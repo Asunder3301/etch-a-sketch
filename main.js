@@ -1,13 +1,16 @@
-//function that creates 16x16 grid
+const container = document.querySelector(".container");
+
 function createRow() {
-    const container = document.querySelector(".container");
+    const row = document.createElement("div");
+    row.classList.add("row")
 
     for (let i = 1; i <= 16; i++) {
         let box = document.createElement("div");
         box.classList.add("box");
 
-        container.appendChild(box);
+        row.appendChild(box);
     }
+    container.appendChild(row);
 }
 
 createRow();
