@@ -4,11 +4,17 @@
 
 body {
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
+    gap: 25px;
     margin: 0;
     height: 100vh;
+}
+
+button {
+    height: 25px;
+    width: 100px;
 }
 
 .container {

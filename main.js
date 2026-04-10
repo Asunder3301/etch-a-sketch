@@ -26,4 +26,8 @@ function createGrid() {
     }
 }
 
-createGrid();
+let button = document.querySelector(".start-btn");
+button.addEventListener("click", () => {
+    let choice = prompt("Enter a Number:", "0");
+    console.log(choice);
+});
