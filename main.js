@@ -1,11 +1,11 @@
 const container = document.querySelector(".container");
 
-function createRow() {
+function createRow(size) {
     //creates and styles a row element
     const row = document.createElement("div");
     row.classList.add("row")
 
-    for (let i = 1; i <= 16; i++) {
+    for (let i = 1; i <= size; i++) {
         //creates and styles a box element
         let box = document.createElement("div");
         box.classList.add("box");
@@ -20,14 +20,14 @@ function createRow() {
     container.appendChild(row);
 }
 
-function createGrid() {
-    for (let i = 1; i <= 16; i++) {
-        createRow();
+function createGrid(size) {
+    for (let i = 1; i <= size; i++) {
+        createRow(size);
     }
 }
 
 let button = document.querySelector(".start-btn");
 button.addEventListener("click", () => {
-    let choice = prompt("Enter a Number:", "0");
-    console.log(choice);
+    let size = prompt("Enter grid size (e.g., 16 for 16x16):", "16");
+    createGrid(size);
 });
