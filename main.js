@@ -16,7 +16,12 @@ function createGrid(size) {
         for (let j = 0; j < size; j++) {
             const box = document.createElement("div");
             box.classList.add("box");
-            box.addEventListener("mouseenter", () => box.classList.add("hover"));
+
+            let r = getRandomInt(1, 255);
+            let g = getRandomInt(1, 255);
+            let b = getRandomInt(1, 255);
+
+            box.addEventListener("mouseenter", () => box.style.backgroundColor = `rgba(${r}, ${g}, ${b})`);
             row.appendChild(box);
         }
         container.appendChild(row);
@@ -39,11 +44,3 @@ button.addEventListener("click", () => {
 
     if (validatedSize) { createGrid(validatedSize); }
 });
-
-for (let i = 1; i <= 100; i++) {
-    let r = getRandomInt(1, 255);
-    let g = getRandomInt(1, 255);
-    let b = getRandomInt(1, 255);
-    
-    console.log(`RGB(${r}, ${g}, ${b})`);
-}
