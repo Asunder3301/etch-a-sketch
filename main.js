@@ -1,5 +1,11 @@
 const container = document.querySelector(".container");
 
+function getRandomInt(min, max) {
+  min = Math.ceil(min);
+  max = Math.floor(max);
+  return Math.floor(Math.random() * (max - min + 1)) + min;
+}
+
 function createGrid(size) {
     container.textContent = "";
 
@@ -33,3 +39,11 @@ button.addEventListener("click", () => {
 
     if (validatedSize) { createGrid(validatedSize); }
 });
+
+for (let i = 1; i <= 100; i++) {
+    let r = getRandomInt(1, 255);
+    let g = getRandomInt(1, 255);
+    let b = getRandomInt(1, 255);
+    
+    console.log(`RGB(${r}, ${g}, ${b})`);
+}
