@@ -21,7 +21,7 @@ function createGrid(size) {
             let g = getRandomInt(1, 255);
             let b = getRandomInt(1, 255);
 
-            box.addEventListener("mouseenter", () => box.style.backgroundColor = `rgba(${r}, ${g}, ${b})`);
+            box.addEventListener("mouseenter", () => { box.style.backgroundColor = `rgb(${r}, ${g}, ${b})`; });
             row.appendChild(box);
         }
         container.appendChild(row);
